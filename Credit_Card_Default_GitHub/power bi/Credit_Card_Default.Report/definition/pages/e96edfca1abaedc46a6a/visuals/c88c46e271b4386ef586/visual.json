@@ -1,0 +1,74 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "c88c46e271b4386ef586",
+  "position": {
+    "x": 24,
+    "y": 557,
+    "width": 608,
+    "height": 133,
+    "z": 55724,
+    "tabOrder": 55724
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Customers"
+                    }
+                  },
+                  "Property": "Default Status"
+                }
+              },
+              "queryRef": "Customers.Default Status",
+              "nativeQueryRef": "Default Status"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Monthly Activity"
+                    }
+                  },
+                  "Property": "Payment to Bill Ratio"
+                }
+              },
+              "queryRef": "Monthly Activity.Payment to Bill Ratio",
+              "nativeQueryRef": "Payment to Bill Ratio"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Six-Month Payment-to-Bill Ratio'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

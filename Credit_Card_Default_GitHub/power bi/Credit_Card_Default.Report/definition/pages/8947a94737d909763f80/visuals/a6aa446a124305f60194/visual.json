@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "a6aa446a124305f60194",
+  "position": {
+    "x": 336,
+    "y": 194,
+    "width": 296,
+    "height": 104,
+    "z": 19736,
+    "tabOrder": 19736
+  },
+  "visual": {
+    "visualType": "card",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Customers"
+                    }
+                  },
+                  "Property": "Default Customers"
+                }
+              },
+              "queryRef": "Customers.Default Customers",
+              "nativeQueryRef": "Default Customers"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

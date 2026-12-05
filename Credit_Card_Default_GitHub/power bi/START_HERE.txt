@@ -1,0 +1,29 @@
+CREDIT CARD DEFAULT | POWER BI DESKTOP
+
+1. Extract the entire ZIP and keep both folders beside Credit_Card_Default.pbip.
+2. Open Credit_Card_Default.pbip in a current Windows Power BI Desktop release.
+   If Desktop asks, enable Power BI Project and enhanced report format (PBIR)
+   in File > Options and settings > Options > Preview features, then restart.
+3. Select Home > Refresh. For archive.ics.uci.edu select Anonymous if asked.
+   The first refresh downloads the official UCI CSV. Internet access is required.
+4. After refresh, the unfiltered Overview should show 30,000 total customers,
+   6,636 default customers, 22.12% default rate and an average limit of NT$167,484.
+5. If a single .pbix file is needed, use File > Save as and select .pbix.
+
+Model notes
+- All original client records are retained, matching the notebook's primary analysis.
+  Its 35 exact duplicate feature/target combinations were checked separately.
+- Customers filter Monthly Activity via the UCI customer ID. Monthly Activity
+  pivots the original six pairs of bill/payment columns into monthly rows.
+- Exact credit bands follow the notebook's upper-inclusive cutoffs. Status
+  codes -2, -1 and 0 are displayed using the source codes.
+- The report covers descriptive default, segmentation and payment trends.
+  The notebook's chi-square test and correlation matrix are outside the report.
+- The project files were structurally inspected. Desktop opening, refresh and
+  visual rendering require Windows Power BI Desktop and were not run here.
+
+Data credit
+I-Cheng Yeh (2009). Default of Credit Card Clients [Dataset].
+UCI Machine Learning Repository. https://doi.org/10.24432/C55S3H
+License: CC BY 4.0. Source columns renamed and grouped for reporting.
+https://creativecommons.org/licenses/by/4.0/

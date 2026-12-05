@@ -1,0 +1,378 @@
+{
+  "name": "Credit_Card_Default",
+  "compatibilityLevel": 1600,
+  "model": {
+    "culture": "en-US",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "sourceQueryCulture": "en-US",
+    "tables": [
+      {
+        "name": "Customers",
+        "columns": [
+          {
+            "name": "Customer ID",
+            "sourceColumn": "Customer ID",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Credit Limit",
+            "sourceColumn": "Credit Limit",
+            "dataType": "int64",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Sex Code",
+            "sourceColumn": "Sex Code",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Education Code",
+            "sourceColumn": "Education Code",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Marital Code",
+            "sourceColumn": "Marital Code",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Age",
+            "sourceColumn": "Age",
+            "dataType": "int64",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "September Status",
+            "sourceColumn": "September Status",
+            "dataType": "int64",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Status 2",
+            "sourceColumn": "Status 2",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Status 3",
+            "sourceColumn": "Status 3",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Status 4",
+            "sourceColumn": "Status 4",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Status 5",
+            "sourceColumn": "Status 5",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Status 6",
+            "sourceColumn": "Status 6",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Bill 1",
+            "sourceColumn": "Bill 1",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Bill 2",
+            "sourceColumn": "Bill 2",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Bill 3",
+            "sourceColumn": "Bill 3",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Bill 4",
+            "sourceColumn": "Bill 4",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Bill 5",
+            "sourceColumn": "Bill 5",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Bill 6",
+            "sourceColumn": "Bill 6",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Payment 1",
+            "sourceColumn": "Payment 1",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Payment 2",
+            "sourceColumn": "Payment 2",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Payment 3",
+            "sourceColumn": "Payment 3",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Payment 4",
+            "sourceColumn": "Payment 4",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Payment 5",
+            "sourceColumn": "Payment 5",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Payment 6",
+            "sourceColumn": "Payment 6",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Default Flag",
+            "sourceColumn": "Default Flag",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Credit Band Order",
+            "sourceColumn": "Credit Band Order",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Gender",
+            "sourceColumn": "Gender",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Education",
+            "sourceColumn": "Education",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Marital Status",
+            "sourceColumn": "Marital Status",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Age Group",
+            "sourceColumn": "Age Group",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Credit Limit Group",
+            "sourceColumn": "Credit Limit Group",
+            "dataType": "string",
+            "summarizeBy": "none",
+            "sortByColumn": "Credit Band Order"
+          },
+          {
+            "name": "Default Status",
+            "sourceColumn": "Default Status",
+            "dataType": "string",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Customers",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Raw = Csv.Document(Web.Contents(\"https://archive.ics.uci.edu\", [RelativePath=\"static/public/350/data.csv\"]), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Raw, [PromoteAllScalars=true]),",
+                "    Renamed = Table.RenameColumns(Headers, {{\"ID\", \"Customer ID\"}, {\"X1\", \"Credit Limit\"}, {\"X2\", \"Sex Code\"}, {\"X3\", \"Education Code\"}, {\"X4\", \"Marital Code\"}, {\"X5\", \"Age\"}, {\"X6\", \"September Status\"}, {\"X7\", \"Status 2\"}, {\"X8\", \"Status 3\"}, {\"X9\", \"Status 4\"}, {\"X10\", \"Status 5\"}, {\"X11\", \"Status 6\"}, {\"X12\", \"Bill 1\"}, {\"X13\", \"Bill 2\"}, {\"X14\", \"Bill 3\"}, {\"X15\", \"Bill 4\"}, {\"X16\", \"Bill 5\"}, {\"X17\", \"Bill 6\"}, {\"X18\", \"Payment 1\"}, {\"X19\", \"Payment 2\"}, {\"X20\", \"Payment 3\"}, {\"X21\", \"Payment 4\"}, {\"X22\", \"Payment 5\"}, {\"X23\", \"Payment 6\"}, {\"Y\", \"Default Flag\"}}),",
+                "    Typed = Table.TransformColumnTypes(Renamed, List.Transform(Table.ColumnNames(Renamed), each {_, Int64.Type})),",
+                "    Gender = Table.AddColumn(Typed, \"Gender\", each if [Sex Code] = 1 then \"Male\" else if [Sex Code] = 2 then \"Female\" else \"Undocumented\", type text),",
+                "    Education = Table.AddColumn(Gender, \"Education\", each if [Education Code] = 1 then \"Graduate School\" else if [Education Code] = 2 then \"University\" else if [Education Code] = 3 then \"High School\" else if [Education Code] = 4 then \"Others\" else \"Undocumented (\" & Text.From([Education Code]) & \")\", type text),",
+                "    Marital = Table.AddColumn(Education, \"Marital Status\", each if [Marital Code] = 1 then \"Married\" else if [Marital Code] = 2 then \"Single\" else if [Marital Code] = 3 then \"Others\" else \"Undocumented (\" & Text.From([Marital Code]) & \")\", type text),",
+                "    AgeGroup = Table.AddColumn(Marital, \"Age Group\", each if [Age] <= 30 then \"21–30\" else if [Age] <= 40 then \"31–40\" else if [Age] <= 50 then \"41–50\" else if [Age] <= 60 then \"51–60\" else \"61–79\", type text),",
+                "    Band = Table.AddColumn(AgeGroup, \"Credit Band Order\", each if [Credit Limit] <= 50000 then 1 else if [Credit Limit] <= 100000 then 2 else if [Credit Limit] <= 200000 then 3 else if [Credit Limit] <= 300000 then 4 else if [Credit Limit] <= 500000 then 5 else 6, Int64.Type),",
+                "    CreditGroup = Table.AddColumn(Band, \"Credit Limit Group\", each {\"10k–50k\",\"50k–100k\",\"100k–200k\",\"200k–300k\",\"300k–500k\",\"500k–1M\"}{[Credit Band Order]-1}, type text),",
+                "    DefaultStatus = Table.AddColumn(CreditGroup, \"Default Status\", each if [Default Flag] = 1 then \"Default\" else \"No Default\", type text)",
+                "in",
+                "    DefaultStatus"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Total Customers",
+            "expression": "COUNTROWS(Customers)",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Default Customers",
+            "expression": "SUM(Customers[Default Flag])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Default Rate",
+            "expression": "DIVIDE([Default Customers], [Total Customers])",
+            "formatString": "0.00%"
+          },
+          {
+            "name": "Average Credit Limit",
+            "expression": "AVERAGE(Customers[Credit Limit])",
+            "formatString": "#,0 \"NT$\""
+          }
+        ]
+      },
+      {
+        "name": "Monthly Activity",
+        "columns": [
+          {
+            "name": "Customer ID",
+            "sourceColumn": "Customer ID",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Bill Amount",
+            "sourceColumn": "Bill Amount",
+            "dataType": "int64",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Payment Amount",
+            "sourceColumn": "Payment Amount",
+            "dataType": "int64",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Month Number",
+            "sourceColumn": "Month Number",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Month",
+            "sourceColumn": "Month",
+            "dataType": "string",
+            "summarizeBy": "none",
+            "sortByColumn": "Month Number"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Monthly Activity",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Customers,",
+                "    Months = {\"September\",\"August\",\"July\",\"June\",\"May\",\"April\"},",
+                "    MonthlyRows = List.Transform({1..6}, (i) =>",
+                "        let",
+                "            Suffix = Text.From(i),",
+                "            Selected = Table.SelectColumns(Source, {\"Customer ID\", \"Bill \" & Suffix, \"Payment \" & Suffix}),",
+                "            Renamed = Table.RenameColumns(Selected, {{\"Bill \" & Suffix,\"Bill Amount\"},{\"Payment \" & Suffix,\"Payment Amount\"}}),",
+                "            Number = Table.AddColumn(Renamed, \"Month Number\", each 10-i, Int64.Type),",
+                "            Month = Table.AddColumn(Number, \"Month\", each Months{i-1}, type text)",
+                "        in Month),",
+                "    Combined = Table.Combine(MonthlyRows)",
+                "in",
+                "    Combined"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Average Bill",
+            "expression": "AVERAGE('Monthly Activity'[Bill Amount])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Average Payment",
+            "expression": "AVERAGE('Monthly Activity'[Payment Amount])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Payment to Bill Ratio",
+            "expression": "DIVIDE(SUM('Monthly Activity'[Payment Amount]), SUM('Monthly Activity'[Bill Amount]))",
+            "formatString": "0.00%"
+          }
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "name": "MonthlyCustomer",
+        "fromTable": "Monthly Activity",
+        "fromColumn": "Customer ID",
+        "toTable": "Customers",
+        "toColumn": "Customer ID"
+      }
+    ],
+    "annotations": [
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"Customers\",\"Monthly Activity\"]"
+      },
+      {
+        "name": "PBI_TimeIntelligenceEnabled",
+        "value": "0"
+      }
+    ]
+  }
+}
